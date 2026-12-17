@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Brasa | Hambúrguer na brasa, montado na sua frente</title>
+  <meta name="description" content="Hamburgueria demonstrativa em 3D: veja o lanche nascer das brasas, escolha no cardápio ou monte o seu camada por camada.">
+  <meta name="theme-color" content="#1d0d08">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fontes/dela-gothic-one.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/css/site.css">
+  <script>document.documentElement.classList.add("js")</script>
+  <script type="module" src="assets/js/site.js"></script>
+</head>
+<body>
+<a class="pular" href="#conteudo">Pular para o conteúdo</a>
+<div class="palco" aria-hidden="true"></div>
+
+<header class="cabecalho">
+  <a class="marca" href="#inicio" aria-label="Brasa, início">Brasa</a>
+  <nav aria-label="Principal">
+    <ul>
+      <li><a href="#montagem">Como é feito</a></li>
+      <li><a href="#cardapio">Cardápio</a></li>
+      <li><a href="#monte">Monte o seu</a></li>
+    </ul>
+  </nav>
+  <button class="abrir-pedido" type="button">Pedido <span class="contagem">0</span></button>
+</header>
+
+<main id="conteudo">
+  <section class="inicio carvao" id="inicio" data-cena="inicio">
+    <h1 class="letreiro"><span class="so-leitor">Brasa Hamburgueria</span><span class="letras" aria-hidden="true"><span>B</span><span>R</span><span>A</span><span>S</span><span>A</span></span></h1>
+    <div class="ancora"><img class="reserva" src="assets/img/brasa.webp" width="900" height="900" alt="Hambúrguer Brasa, com carne, queijo, salada e cebola roxa"></div>
+    <div class="miolo inicio-base">
+      <p class="chamada">Hambúrguer na brasa, montado na sua frente.</p>
+      <div class="acoes">
+        <a class="botao cheio" href="#cardapio">Ver cardápio</a>
+        <a class="botao linha" href="#monte">Montar o meu</a>
+        <button class="botao texto reacender" type="button" hidden>Acender de novo</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="montagem carvao" id="montagem" data-cena="montagem">
+    <div class="preso">
+      <div class="miolo">
+        <h2 class="so-leitor">Como é feito</h2>
+        <ol class="etapas">
+          <li><h3>Pão</h3><div><p>Selado na manteiga até a borda ficar crocante e o miolo continuar macio.</p></div></li>
+          <li><h3>Carne</h3><div><p>Direto na brasa. O fogo tosta por fora e a fumaça tempera por dentro.</p></div></li>
+          <li><h3>Queijo</h3><div><p>Entra com a carne ainda no fogo e derrete até escorrer pelos cantos.</p></div></li>
+          <li><h3>Salada</h3><div><p>Tomate, alface e cebola roxa, frios e crocantes para cortar o calor.</p></div></li>
+          <li><h3>Molho</h3><div><p>Levemente defumado, na base, para o pão receber tudo o que escorre.</p></div></li>
+        </ol>
+        <div class="ancora"></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="cardapio fogo" id="cardapio" data-cena="cardapio">
+    <div class="miolo">
+      <div>
+        <h2 class="titulo">Cardápio</h2>
+        <ul class="lanches">
+          <li data-lanche="brasa"><button type="button" aria-expanded="true"><span class="nome">Brasa</span><span class="preco">R$&nbsp;35,00</span></button>
+            <div class="detalhe"><div><p>Carne na brasa, queijo, tomate, alface, cebola roxa e molho da casa.</p><button class="botao cheio adicionar" type="button">Adicionar Brasa</button></div></div></li>
+          <li data-lanche="carvao"><button type="button" aria-expanded="false"><span class="nome">Duplo Carvão</span><span class="preco">R$&nbsp;51,00</span></button>
+            <div class="detalhe"><div><p>Duas carnes, dois queijos, bacon e molho. Precisa das duas mãos.</p><button class="botao cheio adicionar" type="button">Adicionar Duplo Carvão</button></div></div></li>
+          <li data-lanche="meianoite"><button type="button" aria-expanded="false"><span class="nome">Meia-Noite</span><span class="preco">R$&nbsp;36,00</span></button>
+            <div class="detalhe"><div><p>Carne, queijo, bacon e ovo com a gema mole.</p><button class="botao cheio adicionar" type="button">Adicionar Meia-Noite</button></div></div></li>
+          <li data-lanche="curto"><button type="button" aria-expanded="false"><span class="nome">Curto</span><span class="preco">R$&nbsp;30,00</span></button>
+            <div class="detalhe"><div><p>Carne, queijo, picles e molho. Nada além do necessário.</p><button class="botao cheio adicionar" type="button">Adicionar Curto</button></div></div></li>
+          <li data-lanche="horta"><button type="button" aria-expanded="false"><span class="nome">Da Horta</span><span class="preco">R$&nbsp;34,00</span></button>
+            <div class="detalhe"><div><p>Cogumelo inteiro na brasa, queijo, tomate, alface, cebola roxa e molho.</p><button class="botao cheio adicionar" type="button">Adicionar Da Horta</button></div></div></li>
+        </ul>
+      </div>
+      <div class="coluna-ancora"><div class="ancora"><img class="reserva" src="assets/img/brasa.webp" width="900" height="900" loading="lazy" alt=""></div></div>
+    </div>
+  </section>
+
+  <section class="monte queijo" id="monte" data-cena="monte">
+    <svg class="escorre" viewBox="0 0 1440 170" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path d="M0 0H1440V44C1404 44 1396 92 1364 92S1330 52 1296 52 1264 150 1226 150 1192 60 1150 58 1092 84 1058 84 1020 46 972 46 926 122 890 122 856 50 806 48 744 74 706 74 668 40 620 42 584 166 544 166 510 56 462 54 402 96 366 96 332 48 288 46 246 130 208 130 176 52 134 50 84 70 56 70 28 44 0 44Z"/></svg>
+    <div class="miolo">
+      <div class="coluna-ancora"><div class="ancora"><ol class="pilha reserva" aria-hidden="true"></ol></div></div>
+      <div class="bancada">
+        <h2 class="titulo">Monte o seu</h2>
+        <p class="sem-js">Para montar o seu lanche, ative o JavaScript do navegador.</p>
+        <div class="so-js">
+          <p class="instrucao">Cada toque coloca uma camada em cima da outra.</p>
+          <ul class="despensa"></ul>
+          <p class="so-leitor" id="aviso-monte" role="status"></p>
+          <div class="conta">
+            <p class="total" aria-label="Total"></p>
+            <button class="botao cheio" id="adicionar-meu" type="button">Adicionar ao pedido</button>
+            <button class="botao linha" id="sortear" type="button">Sortear um</button>
+            <button class="botao linha" id="limpar" type="button">Recomeçar</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="fim carvao" id="fim" data-cena="fim">
+    <svg class="escorre" viewBox="0 0 1440 170" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path d="M0 0H1440V50C1400 50 1388 112 1352 112S1318 46 1270 44 1208 70 1172 70 1138 46 1096 48 1056 164 1014 164 980 58 934 56 880 90 846 90 812 42 764 42 716 138 678 138 644 52 598 50 538 78 502 78 468 44 424 46 382 156 342 156 308 54 262 52 202 88 166 88 132 46 88 46 40 62 0 60Z"/></svg>
+    <div class="miolo">
+      <div class="ancora"></div>
+      <div class="fim-texto">
+        <h2 class="titulo">Gostou do ponto?</h2>
+        <p>A Brasa é um projeto demonstrativo: marca, cardápio e preços são fictícios. O site, o 3D e as animações são de verdade.</p>
+        <div class="acoes">
+          <a class="botao cheio" href="https://josegabriel-web.vercel.app/#contato">Quero um site assim</a>
+          <a class="botao linha" href="#inicio">Voltar ao início</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="rodape carvao">
+  <p>Criado por <a href="https://josegabriel-web.vercel.app/">José Gabriel</a></p>
+</footer>
+
+<dialog class="pedido" aria-labelledby="pedido-titulo">
+  <div class="pedido-topo">
+    <h2 id="pedido-titulo">Seu pedido</h2>
+    <button class="botao linha fechar" type="button">Fechar</button>
+  </div>
+  <ul class="itens"></ul>
+  <p class="vazio">Nenhum lanche ainda. Escolha um no cardápio ou monte o seu.</p>
+  <div class="pedido-base">
+    <p class="total"></p>
+    <button class="botao cheio concluir" type="button">Concluir pedido</button>
+  </div>
+  <p class="retorno" role="status"></p>
+</dialog>
+<p class="aviso" role="status"></p>
+</body>
+</html>
